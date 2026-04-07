@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  background:
+    linear-gradient(180deg, rgba(5, 15, 27, 0.28), rgba(3, 10, 19, 0.72)),
+    radial-gradient(circle at top left, rgba(125, 211, 252, 0.2), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(59, 130, 246, 0.22), transparent 30%),
+    url("/background.jpg") center / cover no-repeat fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  body {
+    align-items: stretch;
+    justify-content: flex-start;
+    padding: 16px;
+    background-attachment: scroll;
+    background-position: center top;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 12px;
+  }
+}
